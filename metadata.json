@@ -1,0 +1,8 @@
+{
+  "name": "WinPreCap",
+  "description": "Changes the window preview caption position",
+  "uuid": "winprecap@fragoi.github.com",
+  "shell-version": [
+    "48"
+  ]
+}
